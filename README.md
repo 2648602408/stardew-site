@@ -30,6 +30,15 @@
 
 体积：218,652 → 130,187 字符（省 91 KB）。
 
+## 线上地址
+
+GitHub Pages（仓库 `2648602408/stardew-site`，分支 `main` 根目录）：
+
+- https://2648602408.github.io/stardew-site/
+- 仓库：https://github.com/2648602408/stardew-site
+
+更新方式：改本目录文件 → `git add -A; git commit -m "..."` → `git push`，约 30 秒后自动重新发布。
+
 ## 怎么用
 
 **方式一（最简单）**：双击 `index.html`。
